@@ -13,6 +13,8 @@
 
 如果你收到嘅 SMS、email 或 order record 寫係 partner pickup point，唔好當佢同普通門店自提一樣。
 
+另外，官方 terms 入面仲有一條更廣泛嘅取貨期限條款：如果顧客無按預定時間安排送貨或取貨，亦無喺列明期限內完成相關安排，豐澤可以沒收已收款項，並且唔作退款。
+
 ## 退貨退款唔似內地「七天無理由」
 
 豐澤官方條款寫明，一般情況下唔接受取消訂單或更換產品。15-day money back guarantee policy 主要係處理產品品質問題、送錯、送漏等情況；官方條款亦寫明，純粹因為 personal preference only 而退款，唔適用。

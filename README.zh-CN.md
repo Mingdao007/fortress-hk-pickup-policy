@@ -13,6 +13,8 @@
 
 如果你收到的 SMS、email 或 order record 写的是 partner pickup point，不要默认它和普通门店自提完全一样。
 
+另外，官方 terms 里还有一条更广泛的取货期限条款：如果顾客没有按预定时间安排送货或取货，也没有在列明期限内完成相关安排，丰泽可以没收已收款项，并且不作退款。
+
 ## 退货退款不等于内地“七天无理由”
 
 丰泽官方条款写明，一般情况下不接受取消订单或更换产品。15-day money back guarantee policy 主要处理产品品质问题、送错、送漏等情况；官方条款也写明，单纯基于 personal preference only 的退款请求不适用。

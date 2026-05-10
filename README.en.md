@@ -13,6 +13,8 @@ Fortress uses different wording for **Fortress Store Pickup** and **Partner Pick
 
 If your SMS, email, or order record says partner pickup point, do not assume it follows the same timing as ordinary store pickup.
 
+The official terms also contain a broader collection deadline clause: if customers do not arrange delivery or collection at the scheduled time and do not complete the stated related arrangements within the stated period, Fortress may forfeit payment received and make no refund.
+
 ## No mainland-China-style "7-day no reason return"
 
 Fortress's official terms say that, under normal circumstances, it does not accept product exchange requests or order cancellations. Its 15-day money back guarantee policy mainly covers product quality issues, wrong item, wrong quantity, or missing item situations. The terms also say that refund requests based on personal preference only are not covered.
